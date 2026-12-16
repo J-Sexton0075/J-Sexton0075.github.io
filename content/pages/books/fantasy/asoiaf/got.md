@@ -1,6 +1,5 @@
 +++
 date = '2026-12-16T15:59:30Z'
-draft = true
 title = 'George R.R. Martin | Game of Thrones'
 +++
 What a book! I had no idea what to expect from A Song of Ice and Fire before this, this book being my first introduction to Westeros, and it was overall really impressive.
